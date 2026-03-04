@@ -1,0 +1,4 @@
+export const JWT_CONFIG = {
+  ACCESS_TOKEN_EXPIRE_IN: '7d',
+  REFRESH_TOKEN_EXPIRE_IN: '1y',
+};

@@ -48,7 +48,7 @@ export class User {
   @Prop({
     required: false,
     type: String,
-    match: [/^\d{10}$/, 'phone number must be 10 digits'],
+    //match: [/^\d{10}$/, 'phone number must be 10 digits'],
   })
   phoneNumber: string;
   @Prop({
